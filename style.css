@@ -1,0 +1,95 @@
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 10px;
+}
+
+/* título */
+h1 {
+  font-weight: 300;
+  font-size: 24px;
+}
+
+/* status */
+p {
+  margin: 5px;
+}
+
+/* TABULEIRO RESPONSIVO */
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(60px, 1fr));
+  gap: 8px;
+  justify-content: center;
+  margin: 20px auto;
+  width: min(90vw, 320px);
+}
+
+/* células adaptáveis */
+.celula {
+  aspect-ratio: 1 / 1;
+  background: #111;
+  border: 1px solid #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(24px, 6vw, 40px);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.celula:hover {
+  background: #222;
+}
+
+/* botão */
+button {
+  padding: 10px 20px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #ccc;
+}
+
+/* créditos */
+footer {
+  position: fixed;
+  bottom: 5px;
+  width: 100%;
+}
+
+footer p {
+  font-size: 10px;
+  color: #777;
+}
+
+/* 📱 celular em pé */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  .tabuleiro {
+    width: 95vw;
+  }
+}
+
+/* 💻 notebook / tela deitada */
+@media (min-width: 900px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .tabuleiro {
+    width: 300px;
+  }
+}
